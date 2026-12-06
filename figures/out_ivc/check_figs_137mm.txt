@@ -1,0 +1,173 @@
+IVC Figures 1–8 at final text width (137 mm)
+
+fig1_schematic
+PDF: 137.00 × 35.00 mm. Minimum Text fontsize: 8 pt.
+Inputs read: 0 distinct files with SHA-256
+Procedural schematic. No empirical values or prior data CHECKs.
+PNG size: 1618 × 413 px
+Render exit 0. PDF font audit: Arial family only. PNG at 100%: no label overlap or clipping. Rounded box text, arrows, branch labels and the H4 note are legible.
+
+fig2_examples
+PDF: 137.00 × 106.00 mm. Minimum Text fontsize: 8 pt.
+Inputs read: 15 distinct files with SHA-256
+CHECK PASS. Evaluation decoder, density, rule choice and mapped crop checks.
+VisDrone test-dev: 0000006_00159_d_0000001.jpg (1360×765), first matching size in sorted list (1 JPEG headers inspected), defect seed 401.
+Crops: 64×64. Windows are zero-based half-open intervals in native pixels.
+Centre: closest supplied-mask defect to the image midpoint by squared Euclidean distance, ties by row then column. Origin is (column − 32, row − 32), clamped to the image.
+Synthetic comparators: descriptor_values.csv means over 24 validation filenames at 1360×765; Table 1 rounds them.
+Real-map comparators are approximate PROTOCOL.md values; descriptor_values.csv has no real-map means.
+Ratio = image density / reference. Both mask-error images carry every generated defect.
+Border: figure treats outside the image as clean; descriptor CSV code uses OpenCV's default erosion border.
+Condition        Image ρ_b    Reference ρ_b  Table 1  Ratio    Rule/expected  Full true/supplied   Crop true/boundary/unmapped  Window and nearest mapped pixel
+dots_0.1         0.000999616  0.000999616  0.00100   1.0000  H0 / H0    1040 /  1040      3 /    3 /    0  x=[653,717), y=[364,428); nearest (row, col)=(396, 685)
+dots_1           0.010000000  0.010000000  0.01000   1.0000  H4 / H4   10404 / 10404     41 /   41 /    0  x=[642,706), y=[343,407); nearest (row, col)=(375, 674)
+col1_0.1         0.000999616  0.000999616  0.00100   1.0000  H0 / H0    1040 /  1040     33 /   33 /    0  x=[634,698), y=[242,306); nearest (row, col)=(274, 666)
+col1_1           0.010000000  0.010000000  0.01000   1.0000  H4 / H4   10404 / 10404     64 /   64 /    0  x=[637,701), y=[350,414); nearest (row, col)=(382, 669)
+col7_0.1         0.000296040  0.000291234  0.00029   1.0165  H0 / H0    1040 /  1040    228 /   71 /    0  x=[946,1010), y=[116,180); nearest (row, col)=(148, 978)
+col7_1           0.002877739  0.002863322  0.00286   1.0050  H0 / H0   10404 / 10404    448 /  128 /    0  x=[1016,1080), y=[350,414); nearest (row, col)=(382, 1048)
+clu3_0.1         0.000889081  0.000888601  0.00089   1.0005  H0 / H0    1040 /  1040      9 /    8 /    0  x=[626,690), y=[368,432); nearest (row, col)=(400, 658)
+clu3_1           0.008877355  0.008872429  0.00887   1.0006  H4 / H4   10404 / 10404     18 /   16 /    0  x=[633,697), y=[365,429); nearest (row, col)=(397, 665)
+clu9_0.1         0.000397924  0.000396843  0.00040   1.0027  H0 / H0    1040 /  1040    149 /   62 /    0  x=[703,767), y=[331,395); nearest (row, col)=(363, 735)
+clu9_1           0.003935025  0.003934665  0.00393   1.0001  H4 / H4   10404 / 10404     81 /   32 /    0  x=[646,710), y=[357,421); nearest (row, col)=(389, 678)
+row3_1           0.007389466  0.007385621  0.00739   1.0005  H4 / H4   10404 / 10404    192 /  128 /    0  x=[647,711), y=[406,470); nearest (row, col)=(438, 679)
+mixed_1          0.007631680  0.007598480  0.00760   1.0044  H4 / H4   10404 / 10404      6 /    6 /    0  x=[650,714), y=[353,417); nearest (row, col)=(385, 682)
+dots_1_maskerr   0.008997501  0.009000745  0.00900   0.9996  H4 / H4   10404 /  9361     41 /   36 /    5  x=[642,706), y=[343,407); nearest (row, col)=(375, 674)
+clu3_1_maskerr   0.007991157  0.007987913  0.00799   1.0004  H4 / H4   10404 /  9364     18 /   16 /    0  x=[633,697), y=[365,429); nearest (row, col)=(397, 665)
+real_decam       0.012919070  0.011000000        —   1.1745  H4 / H4   22421 / 22421      1 /    1 /    0  x=[862,926), y=[268,332); nearest (row, col)=(300, 894)
+real_decamctr    0.000396002  0.000400000        —   0.9900  H0 / H0     421 /   421     65 /   56 /    0  x=[957,1021), y=[350,414); nearest (row, col)=(382, 989)
+real_hayabusa    0.016554210  0.017000000        —   0.9738  H4 / H4   17223 / 17223     73 /   73 /    0  x=[646,710), y=[349,413); nearest (row, col)=(381, 678)
+Rule mismatches: none.
+All 17 crops contain mapped defects. All full-image boundary counts and choices match round 1.
+Label changes: Columns 1 px, 0.1% → Cols 1 px, 0.1%; Columns 1 px, 1% → Cols 1 px, 1%; Columns 7 px, 0.1% → Cols 7 px, 0.1%; Columns 7 px, 1% → Cols 7 px, 1%; Clusters 3×3, 0.1% → 3×3, 0.1%; Clusters 3×3, 1% → 3×3, 1%; Clusters 9×9, 0.1% → 9×9, 0.1%; Clusters 9×9, 1% → 9×9, 1%; Rows 3 px, 1% (held-out) → Rows 3 px, 1%; Mixed, 1% (held-out) → Mixed, 1%; Dots, 1%, 10% unmapped → Dots, 1% / 10% missing; Clusters 3×3, 1%, 10% unmapped → 3×3, 1% / 10% missing
+PNG size: 1618 × 1251 px
+Render exit 0. PDF font audit: Arial family only. PNG at 100%: no label overlap or clipping. All 18 cells, density and handling labels, and both legend lines are legible.
+
+fig3_descriptors
+PDF: 137.00 × 60.00 mm. Minimum Text fontsize: 8 pt.
+Inputs read: 29 distinct files with SHA-256
+CHECK PASS. Spearman ρ (boundary, coverage, diffuseness), 14 conditions per study.
+  yolo: 0.90, 0.72, 0.36
+  rtdetr: 0.89, 0.60, 0.42
+  sds: 0.61, 0.71, -0.24
+Two random source spot checks (seed 20261205)
+dots_0.1: F:\在研项目\UAV缺陷SCI\code\results_multi\descriptor_compare\descriptor_values.csv: dots_0.1,0.0009996155324875045,0.0009996155324875045,0.9991085703174273,0.000998724445530685,0.24284676535490135,0.16649333319906567,0.11875212406225177,-0.10468725411741708
+  F:\在研项目\UAV缺陷SCI\code\results_multi\rtdetr_adamw_test-dev\T1a\dots_0.1\s401\H0\summary.json: AP_small=13.185359350671114
+  F:\在研项目\UAV缺陷SCI\code\results_multi\rtdetr_adamw_test-dev\T1a\dots_0.1\s401\H4\summary.json: AP_small=13.397781865343692
+  losses: yolo=0.16649333319906567, rtdetr=0.21242251467257844, sds=-0.10468725411741708
+mixed_1: F:\在研项目\UAV缺陷SCI\code\results_multi\descriptor_compare\descriptor_values.csv: mixed_1,0.010000000000000004,0.007598479751377677,0.5045535390575727,0.005045535390575727,1.2282299301216462,0.7965782269594257,0.2899837624736774,1.600225101242808
+  F:\在研项目\UAV缺陷SCI\code\results_multi\rtdetr_adamw_test-dev\T1a\mixed_1\s401\H0\summary.json: AP_small=12.784094597045595
+  F:\在研项目\UAV缺陷SCI\code\results_multi\rtdetr_adamw_test-dev\T1a\mixed_1\s401\H4\summary.json: AP_small=13.325807021895738
+  losses: yolo=0.7965782269594257, rtdetr=0.541712424850143, sds=1.600225101242808
+PNG size: 1618 × 708 px
+Render exit 0. PDF font audit: Arial family only. PNG at 100%: no label overlap or clipping. All three r_s tables clear the data. Some scatter markers share or nearly share coordinates.
+
+fig4_c7_forest
+PDF: 137.00 × 76.00 mm. Minimum Text fontsize: 8 pt.
+Inputs read: 4 distinct files with SHA-256
+CHECK PASS. 6 skip rows, 8 repair conditions collapsed to one, plus the pooled row per study. Density order from F:\在研项目\UAV缺陷SCI\code\results_multi\descriptor_compare\descriptor_values.csv.
+  yolo: -0.038723 [-0.053256, -0.029436]
+  rtdetr: -0.026125 [-0.061090, -0.015531]
+  sds: -0.037188 [-0.106051, +0.031940]
+Two random source spot checks (seed 20261205)
+yolo/col7_0.1: F:\在研项目\UAV缺陷SCI\code\results_multi\cstats\c7_table.csv: C7_col7_0.1,"T1s42, T1s43 / col7_0.1 / s401, s502, s603 / H0","T1s42, T1s43 / col7_0.1 / s401, s502, s603 / H4",6,"-0.019645 [-0.031029, 0.020048]","-0.022508 [-0.032686, -0.005868]","-0.034396 [-0.053620, -0.013625]"
+rtdetr/dots_1_maskerr: F:\在研项目\UAV缺陷SCI\code\results_multi\cstats_rtdetr_adamw\c7_table.csv: C7_dots_1_maskerr,T1a / dots_1_maskerr / s401 / H4,T1a / dots_1_maskerr / s401 / H4,1,"0.000000 [0.000000, 0.000000]","0.000000 [0.000000, 0.000000]","0.000000 [0.000000, 0.000000]"
+PNG size: 1618 × 897 px
+Render exit 0. PDF font audit: Arial family only. PNG at 100%: no label overlap or clipping. Study headings, six skip labels, the collapsed repair row and pooled label are legible.
+
+fig5_threshold_sweep
+PDF: 137.00 × 55.00 mm. Minimum Text fontsize: 8 pt.
+Inputs read: 114 distinct files with SHA-256
+CHECK PASS. SGD validation max absolute discrepancy: 4.71844785466e-16 over 15 values.
+CHECK PASS. AdamW k=1..14: +0.003, -0.002, -0.008, -0.023, -0.018, -0.026, -0.043, -0.057, -0.096, -0.160, -0.233, -0.313, -0.408, -0.438
+Shaded all-study range(s): [0.0, 0.007385620915032678)
+Empty intervals (k): [4, 13]. Final open interval shown to 0.0109993.
+Frozen threshold: yolo=-0.03872280544498904, rtdetr=-0.02612512867138531, sds=-0.03718849082724418
+AdamW LOO thresholds unavailable; no LOO triangles in its panel. Archived LOO: [(0.0024671400422914265, 1), (0.0033989931757016528, 12), (0.005124471357170318, 1)].
+Two random source spot checks (seed 20261205)
+F:\在研项目\UAV缺陷SCI\code\results_multi\threshold_robustness\threshold_robustness.json: {'k': 1, 'low': 0.00029123414071510946, 'high': 0.0003968425605536332, 'h0': ['col7_0.1'], 'yolo': -0.001403212085469304, 'rtdetr': 0.0009217699317783035, 'rtdetr640': -0.002221857426919779, 'sds': -0.009548137815375668}
+  Newly included col7_0.1: F:\在研项目\UAV缺陷SCI\code\results_multi\rtdetr_adamw_test-dev\T1a\col7_0.1\s401\H0\summary.json: AP_small=13.421121672088162; F:\在研项目\UAV缺陷SCI\code\results_multi\rtdetr_adamw_test-dev\T1a\col7_0.1\s401\H4\summary.json: AP_small=13.374418937307029
+  AdamW d_c=0.046702734781133515; cumulative mean=0.0033359096272238225
+F:\在研项目\UAV缺陷SCI\code\results_multi\threshold_robustness\threshold_robustness.json: {'k': 12, 'low': 0.009000744905805462, 'high': 0.010000000000000004, 'h0': ['clu3_0.1', 'clu3_1', 'clu3_1_maskerr', 'clu9_0.1', 'clu9_1', 'col1_0.1', 'col7_0.1', 'col7_1', 'dots_0.1', 'dots_1_maskerr', 'mixed_1', 'row3_1'], 'yolo': -0.39641235097217054, 'rtdetr': -0.14134462934704337, 'rtdetr640': -0.372912555244728, 'sds': -0.886733783439289}
+  Newly included dots_1_maskerr: F:\在研项目\UAV缺陷SCI\code\results_multi\rtdetr_adamw_test-dev\T1a\dots_1_maskerr\s401\H0\summary.json: AP_small=12.073348890404178; F:\在研项目\UAV缺陷SCI\code\results_multi\rtdetr_adamw_test-dev\T1a\dots_1_maskerr\s401\H4\summary.json: AP_small=13.196880957957525
+  AdamW d_c=-1.123532067553347; cumulative mean=-0.31340408710792794
+PNG size: 1618 × 649 px
+Render exit 0. PDF font audit: Arial family only. PNG at 100%: no label overlap or clipping. Titles, leave-one-out counts and reference labels are legible. Closely spaced early-step markers overlap.
+
+fig6_accuracy_latency
+PDF: 137.00 × 64.00 mm. Minimum Text fontsize: 8 pt.
+Inputs read: 620 distinct files with SHA-256
+Figure 6 — CPU-side latency and accuracy by handling for T1
+x averages the per-image CPU-side means across 14 defects. Accuracy averages the run summaries within each defect, then weights the 14 defects equally.
+P8 reuses H0/H4 files according to the camera policy. Per-panel totals count unique inputs. The arrows show the Part A change in CPU-side time, rounded to whole %.
+
+(a) yolo, 5 points, 22568 distinct timing records in 56 files, 336 distinct summary files
+  H0: (3.955515987 ms, 10.875695344 points), 5642 timing records, 84 summary files
+  H1: (30.573775984 ms, 11.406101279 points), 5642 timing records, 84 summary files
+  H3: (34.177543903 ms, 11.405059723 points), 5642 timing records, 84 summary files
+  H4: (24.773275559 ms, 11.408755088 points), 5642 timing records, 84 summary files
+  P8: (17.557984296 ms, 11.370032283 points), 5642 timing records, 84 summary files
+  CHECK PASS. Archived CPU timing reproduced. P8 change -29.125%; P8 minus H4 accuracy -0.038723 points.
+
+(b) rtdetr, 5 points, 22568 distinct timing records in 56 files, 56 distinct summary files
+  H0: (3.996192432 ms, 12.887473066 points), 5642 timing records, 14 summary files
+  H1: (30.384096046 ms, 13.328785285 points), 5642 timing records, 14 summary files
+  H3: (34.121761468 ms, 13.329006916 points), 5642 timing records, 14 summary files
+  H4: (24.949052889 ms, 13.325940884 points), 5642 timing records, 14 summary files
+  P8: (17.688886370 ms, 13.299815756 points), 5642 timing records, 14 summary files
+  CHECK PASS. Archived CPU timing reproduced. P8 change -29.100%; P8 minus H4 accuracy -0.026125 points.
+
+(c) sds, 5 points, 24920 distinct timing records in 56 files, 56 distinct summary files
+  H0: (14.613454012 ms, 13.054100944 points), 6230 timing records, 14 summary files
+  H1: (151.268651413 ms, 14.035537014 points), 6230 timing records, 14 summary files
+  H3: (196.722837769 ms, 14.091311165 points), 6230 timing records, 14 summary files
+  H4: (126.735232536 ms, 14.086616357 points), 6230 timing records, 14 summary files
+  P8: (90.123077703 ms, 14.049427866 points), 6230 timing records, 14 summary files
+  CHECK PASS. Archived CPU timing reproduced. P8 change -28.889%; P8 minus H4 accuracy -0.037188 points.
+Two random source spot checks (seed 20261205)
+yolo H0, col1_1, source handling H0
+  timing_v2\T1s42\col1_1\s401\H0\images.json, 9999947_00000_d_0000026.jpg, group='9999947'
+  latency_ms=21.09629998449236; inference_nms_ms=16.351800004485995; CPU-side ms=4.74449998001; condition mean=3.98072084238 (n=403)
+  test-dev\T1s43\col1_1\s502\H0\summary.json, AP_small=10.837873704471352; condition mean=10.972325896 (n=6)
+sds H4, col1_1, source handling H4
+  sds_timing\T1s42\col1_1\s401\H4\images.json, 14893.jpg, group='video|m210|NorthSea_Sat_Z30_DJI005|NorthSea_Sat_Z30_DJI005.MP4'
+  latency_ms=48.37170010432601; inference_nms_ms=12.02769996598363; CPU-side ms=36.3440001383; condition mean=112.96754045 (n=445)
+  sds_test\T1s42\col1_1\s401\H4\summary.json, AP_small=14.105604550219622; condition mean=14.1056045502 (n=1)
+PNG size: 1618 × 755 px
+Render exit 0. PDF font audit: Arial family only. PNG at 100%: no label overlap or clipping. Off-scale H0 arrows and values, all three −29% labels, and the RT-DETR-l timing note are legible.
+
+fig7_realmaps_raw
+PDF: 137.00 × 108.80 mm. Minimum Text fontsize: 8 pt.
+Inputs read: 5 distinct files with SHA-256
+CHECK PASS. Hayabusa2 T0 H4 − H0:
+  yolo: (7.4912899433473195, 6.710131100687427, 8.787492450001308)
+  rtdetr: (6.781248045314177, 6.049663263821082, 8.008898873854903)
+CHECK PASS. AdamW DECam centre crop regret: (-0.035093246066608685, -0.09023097920883952, 0.010613128847701036)
+CHECK PASS. YOLO RAW pooled: (-0.033835303456911624, -0.048489725415094866, -0.021120080714773445)
+RAW: 6 skip rows, 8 repair conditions collapsed to one, plus pooled.
+RAW pooled yolo: (-0.033835303456911624, -0.048489725415094866, -0.021120080714773445), source: F:\在研项目\UAV缺陷SCI\code\results_multi\raw_ci\raw_ci.json
+RAW pooled rtdetr: (-0.023795562872525967, -0.04591483007164216, -0.012526879451001734), source: F:\在研项目\UAV缺陷SCI\code\results_multi\raw_ci\raw_ci.json
+Two random source spot checks (seed 20261205)
+F:\在研项目\UAV缺陷SCI\code\results_multi\realmap_ci\realmap_ci.json: {"study": "yolo", "camera": "real_decam", "comparison": "a_regret T1+P8 - T1+H4", "a": "T1+H4", "b": "T1+H4", "AP": {"point": 0.0, "low95": 0.0, "high95": 0.0}, "AP_small": {"point": 0.0, "low95": 0.0, "high95": 0.0}, "AP50": {"point": 0.0, "low95": 0.0, "high95": 0.0}}
+F:\在研项目\UAV缺陷SCI\code\results_multi\raw_ci\raw_ci.json: yolo/col1_1/P8_minus_H4/AP_small: {'point': 0.0, 'low95': 0.0, 'high95': 0.0}
+PNG size: 1618 × 1284 px
+Render exit 0. PDF font audit: Arial family only. PNG at 100%: no label overlap or clipping. Map labels and choices, both study keys, RAW condition rows and the axis title are legible.
+
+fig8_training_gain
+PDF: 137.00 × 60.00 mm. Minimum Text fontsize: 8 pt.
+Inputs read: 4 distinct files with SHA-256
+CHECK PASS. T1 − T0 in AP_small points, 95% CI:
+  yolo/C4_clean: (-0.101515, -0.384484, 0.152209)
+  yolo/C3b_dots_1: (-0.082908, -0.340879, 0.151472)
+  yolo/C3b_dots_1_maskerr: (0.454451, 0.112835, 0.944895)
+  yolo/real_hayabusa: (5.020347291524945, 4.325733193133638, 5.97524397998817)
+  rtdetr/C4_clean: (0.06455, -0.357908, 0.482048)
+  rtdetr/C3b_dots_1: (0.052678, -0.34888, 0.468742)
+  rtdetr/C3b_dots_1_maskerr: (0.786582, 0.237416, 1.509897)
+  rtdetr/real_hayabusa: (4.855432736276146, 3.990001720307017, 5.82645051637108)
+Two random source spot checks (seed 20261205)
+yolo/C4_clean: F:\在研项目\UAV缺陷SCI\code\results_multi\cstats_table\cstats_table.csv: C4_clean,"T1s42, T1s43 / clean / s401 / H0","T0s42, T0s43 / clean / s401 / H0",2,"-0.101515 [-0.384484, 0.152209]","-0.075469 [-0.425747, 0.211795]","0.024709 [-0.631191, 0.499837]"
+rtdetr/C3b_dots_1: F:\在研项目\UAV缺陷SCI\code\results_multi\cstats_rtdetr_adamw\cstats_table.csv: C3b_dots_1,T1a / dots_1 / s401 / H1,T0a / dots_1 / s401 / H1,1,"0.052678 [-0.348880, 0.468742]","-0.262387 [-0.665691, 0.122222]","-0.284089 [-0.901992, 0.358731]"
+PNG size: 1618 × 708 px
+Render exit 0. PDF font audit: Arial family only. PNG at 100%: no label overlap or clipping. All four row labels, both axes and the detector key are legible.
+
+Montage: 1618 × 6805 px at 300 dpi. Viewed in figure-number order. Each inserted panel was verified pixel-for-pixel against the original PNG, with seven 20 px white gaps. All labels are legible at native size.

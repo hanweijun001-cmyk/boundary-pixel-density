@@ -1,0 +1,49 @@
+{
+ "gpu": "NVIDIA GeForce RTX 2070 SUPER",
+ "torch": "2.13.0+cu126",
+ "n_images": 51,
+ "warmup": 20,
+ "reps": 200,
+ "conditions": {
+  "dots_1": {
+   "gpu_resident_ms_median": 3.671231985092163,
+   "gpu_with_upload_ms_median": 4.465167999267578,
+   "cpu_h1_ms_median": 9.618900017812848,
+   "pixels_differing_vs_cpu": 0,
+   "max_abs_diff": 0,
+   "defective_pixels": 629000
+  },
+  "col1_1": {
+   "gpu_resident_ms_median": 3.6761600971221924,
+   "gpu_with_upload_ms_median": 4.466991901397705,
+   "cpu_h1_ms_median": 9.503599954769015,
+   "pixels_differing_vs_cpu": 0,
+   "max_abs_diff": 0,
+   "defective_pixels": 629000
+  },
+  "clu3_1": {
+   "gpu_resident_ms_median": 3.6530399322509766,
+   "gpu_with_upload_ms_median": 4.38752007484436,
+   "cpu_h1_ms_median": 10.136500000953674,
+   "pixels_differing_vs_cpu": 0,
+   "max_abs_diff": 0,
+   "defective_pixels": 629000
+  },
+  "clu9_1": {
+   "gpu_resident_ms_median": 12.860112190246582,
+   "gpu_with_upload_ms_median": 13.62169599533081,
+   "cpu_h1_ms_median": 59.67570003122091,
+   "pixels_differing_vs_cpu": 0,
+   "max_abs_diff": 0,
+   "defective_pixels": 629000
+  },
+  "mixed_1": {
+   "gpu_resident_ms_median": 12.845823764801025,
+   "gpu_with_upload_ms_median": 13.607327938079834,
+   "cpu_h1_ms_median": 51.5222999965772,
+   "pixels_differing_vs_cpu": 0,
+   "max_abs_diff": 0,
+   "defective_pixels": 629000
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+  "resamples": 2000,
+  "seed": 20261117,
+  "clusters": 8,
+  "images": 1780,
+  "paired_seed_sets": 2,
+  "A": [
+    "results_multi\\sds_test\\T0s42\\clu3_1_maskerr\\s401\\H4",
+    "results_multi\\sds_test\\T1s42\\clu3_1_maskerr\\s401\\H4"
+  ],
+  "B": [
+    "results_multi\\sds_test\\T0s42\\clu3_1_maskerr\\s401\\H2",
+    "results_multi\\sds_test\\T1s42\\clu3_1_maskerr\\s401\\H2"
+  ],
+  "direction": "A minus B; latency ratios A/B; accuracy in percentage points",
+  "metrics": {
+    "AP_difference": {
+      "point": 0.007872109768818802,
+      "low95": -0.01153901229615779,
+      "high95": 0.02309278208658938,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "AP_small_difference": {
+      "point": 0.005607448718238928,
+      "low95": -0.00386520863107036,
+      "high95": 0.05954516722857004,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "AP50_difference": {
+      "point": 0.003618132047083833,
+      "low95": -0.012662627646007429,
+      "high95": 0.04132781397443654,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    }
+  },
+  "latency": {
+    "median_ms_difference": {
+      "point": -40.799900045385584,
+      "low95": -44.37481382628903,
+      "high95": -7.8700292593566905,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "median_latency_ratio": {
+      "point": 0.843362857307578,
+      "low95": 0.8354846564772983,
+      "high95": 0.9180405644909412,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "mean_ms_difference": {
+      "point": -27.460638429803424,
+      "low95": -37.59385350413518,
+      "high95": -16.24203921122279,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "mean_latency_ratio": {
+      "point": 0.8701528519398039,
+      "low95": 0.8638028873612871,
+      "high95": 0.8787399201324986,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    }
+  },
+  "resampling": "Uniform sampling of video groups with replacement; every image in each drawn cluster replicated; same draws for both arms and all seeds; arithmetic mean across matched seeds",
+  "undefined": "Resamples without any valid GT for a metric are undefined, excluded from its percentile, and counted explicitly"
+}

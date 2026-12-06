@@ -1,0 +1,38 @@
+{
+  "figure": "fig7_realmaps_raw",
+  "script": "F:\\在研项目\\UAV缺陷SCI\\figures\\ivc_fig7_realmaps_raw.py",
+  "script_sha256": "31319cb95fba5531b4ad858fa1d0dd383e204e5e003b57cbb24c13d753a9e72c",
+  "inputs": [
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\realmap_ci\\realmap_ci.json",
+      "sha256": "35f82bf8b88089b51d9671dd38817cd5478eb6255fdab92156645980e44219c7"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\realmap_ci_rtdetr_adamw\\realmap_ci.json",
+      "sha256": "b750db6511ceb390d6084836a16932f54085eec7d715dbbd6e4a74fec81ba00c"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\raw_ci\\raw_ci.json",
+      "sha256": "e8032991b3152444f9953eca557283674c3e536c01ca84516250c17fc381a118"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\raw_ci\\raw_ci.md",
+      "sha256": "750bb5035df59c650d9f8c0bf068c6cfc1a89368ea5db43763aad1b3ea7d672e"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\descriptor_compare\\descriptor_values.csv",
+      "sha256": "c9804b3cc83b532f6c7d9769521e618823fac67cd199af260abdacc230b4e4f6"
+    }
+  ],
+  "outputs": {
+    "F:\\在研项目\\UAV缺陷SCI\\figures\\out_ivc\\fig7_realmaps_raw.pdf": "60e5c4b9912c6da3a7eccd3f3c46330d6facac806ca10bc1ad513459f7f006ca",
+    "F:\\在研项目\\UAV缺陷SCI\\figures\\out_ivc\\fig7_realmaps_raw.png": "e06f00f419933b080c1368934cf4adc41628a3a85aa19f45038145a5e7ce31b3"
+  },
+  "notes": [
+    "Real-map RT-DETR-l uses AdamW. Bayer-domain RT-DETR-l uses the SGD pair."
+  ],
+  "python": "3.12.14",
+  "matplotlib": "3.10.3",
+  "made": "2026-12-05 19:12:37",
+  "integrity": "drawn by code from result files only; no generative or AI image editing"
+}

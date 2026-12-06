@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Boundary-pixel density: code, protocol and results for a calibration-map rule for dead and hot pixels in UAV small-object detection"
+authors:
+  - family-names: Han
+    given-names: Weijun
+    orcid: "https://orcid.org/0009-0003-0362-7095"
+    affiliation: "School of Information Engineering, Shenyang University of Chemical Technology"
+  - family-names: Zhang
+    given-names: Danni
+    orcid: "https://orcid.org/0009-0007-6766-2964"
+    affiliation: "School of Information Engineering, Shenyang University of Chemical Technology"
+version: "1.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/hanweijun001-cmyk/boundary-pixel-density"

@@ -1,0 +1,91 @@
+{
+  "resamples": 2000,
+  "seed": 20261117,
+  "clusters": 61,
+  "images": 1610,
+  "paired_seed_sets": 12,
+  "A": [
+    "results_multi\\test-dev\\T0s42\\col7_1\\s401\\H4",
+    "results_multi\\test-dev\\T0s42\\col7_1\\s502\\H4",
+    "results_multi\\test-dev\\T0s42\\col7_1\\s603\\H4",
+    "results_multi\\test-dev\\T0s43\\col7_1\\s401\\H4",
+    "results_multi\\test-dev\\T0s43\\col7_1\\s502\\H4",
+    "results_multi\\test-dev\\T0s43\\col7_1\\s603\\H4",
+    "results_multi\\test-dev\\T1s42\\col7_1\\s401\\H4",
+    "results_multi\\test-dev\\T1s42\\col7_1\\s502\\H4",
+    "results_multi\\test-dev\\T1s42\\col7_1\\s603\\H4",
+    "results_multi\\test-dev\\T1s43\\col7_1\\s401\\H4",
+    "results_multi\\test-dev\\T1s43\\col7_1\\s502\\H4",
+    "results_multi\\test-dev\\T1s43\\col7_1\\s603\\H4"
+  ],
+  "B": [
+    "results_multi\\test-dev\\T0s42\\col7_1\\s401\\H2",
+    "results_multi\\test-dev\\T0s42\\col7_1\\s502\\H2",
+    "results_multi\\test-dev\\T0s42\\col7_1\\s603\\H2",
+    "results_multi\\test-dev\\T0s43\\col7_1\\s401\\H2",
+    "results_multi\\test-dev\\T0s43\\col7_1\\s502\\H2",
+    "results_multi\\test-dev\\T0s43\\col7_1\\s603\\H2",
+    "results_multi\\test-dev\\T1s42\\col7_1\\s401\\H2",
+    "results_multi\\test-dev\\T1s42\\col7_1\\s502\\H2",
+    "results_multi\\test-dev\\T1s42\\col7_1\\s603\\H2",
+    "results_multi\\test-dev\\T1s43\\col7_1\\s401\\H2",
+    "results_multi\\test-dev\\T1s43\\col7_1\\s502\\H2",
+    "results_multi\\test-dev\\T1s43\\col7_1\\s603\\H2"
+  ],
+  "direction": "A minus B; latency ratios A/B; accuracy in percentage points",
+  "metrics": {
+    "AP_difference": {
+      "point": 0.06313740954540374,
+      "low95": 0.023207686981154836,
+      "high95": 0.08863436004458305,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "AP_small_difference": {
+      "point": 0.02687519030187809,
+      "low95": 0.0010160823725387698,
+      "high95": 0.052406410001721304,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "AP50_difference": {
+      "point": 0.08695030829950252,
+      "low95": 0.03749934505341789,
+      "high95": 0.13584845025820927,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    }
+  },
+  "latency": {
+    "median_ms_difference": {
+      "point": -66.7053833361327,
+      "low95": -89.19560374833964,
+      "high95": -64.4368459315956,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "median_latency_ratio": {
+      "point": 0.3875978335202868,
+      "low95": 0.38024413713050437,
+      "high95": 0.4017963107454477,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "mean_ms_difference": {
+      "point": -72.79249144949645,
+      "low95": -88.24259786666153,
+      "high95": -65.13501343386716,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "mean_latency_ratio": {
+      "point": 0.4267525478218496,
+      "low95": 0.4032377937625439,
+      "high95": 0.45215428689798454,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    }
+  },
+  "resampling": "Uniform sampling of sequence prefixes with replacement; every image in each drawn cluster replicated; same draws for both arms and all seeds; arithmetic mean across matched seeds",
+  "undefined": "Resamples without any valid GT for a metric are undefined, excluded from its percentile, and counted explicitly"
+}

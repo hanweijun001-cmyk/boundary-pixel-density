@@ -1,0 +1,32 @@
+{
+  "figure": "fig4_c7_forest",
+  "script": "F:\\在研项目\\UAV缺陷SCI\\figures\\ivc_fig4_c7_forest.py",
+  "script_sha256": "3079229c62431e9ede042a60b387498797333c03b0c1b3ea72b4d2848c577d39",
+  "inputs": [
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\descriptor_compare\\descriptor_values.csv",
+      "sha256": "c9804b3cc83b532f6c7d9769521e618823fac67cd199af260abdacc230b4e4f6"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\cstats\\c7_table.csv",
+      "sha256": "da42d446c644a5a515282317eba7291fe25d199222b5988982fb8dcd4e33db23"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\cstats_rtdetr_adamw\\c7_table.csv",
+      "sha256": "cdffea4b6d03e3477d92d826445a4a625653f1a4f654078e73bae90e53f2be91"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\cstats_sds\\c7_table.csv",
+      "sha256": "7b5eb3f7f22355a808fab233e636bc5915ef315722356503eb868d342bc06feb"
+    }
+  ],
+  "outputs": {
+    "F:\\在研项目\\UAV缺陷SCI\\figures\\out_ivc\\fig4_c7_forest.pdf": "03e78c060ce9508c9d79fb2a1d0ef3385db252eece54ada067b4315563a9559d",
+    "F:\\在研项目\\UAV缺陷SCI\\figures\\out_ivc\\fig4_c7_forest.png": "8c35b281b9261ea98af01e367aba07074df735ea91891378fdb84b1373b60d5a"
+  },
+  "notes": [],
+  "python": "3.12.14",
+  "matplotlib": "3.10.3",
+  "made": "2026-12-05 19:12:34",
+  "integrity": "drawn by code from result files only; no generative or AI image editing"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Boundary-pixel density: code, protocol and results for a calibration-map rule for dead and hot pixels in UAV small-object detection",
+  "upload_type": "software",
+  "description": "Code, dated study protocol with all amendments, per-image score tables and statistical results for the manuscript 'Repair, Robust Training, or Neither? A Calibration-Map Rule for Dead and Hot Pixels in UAV Small-Object Detection' (W. Han, D. Zhang).",
+  "creators": [
+    {"name": "Han, Weijun", "affiliation": "Shenyang University of Chemical Technology", "orcid": "0009-0003-0362-7095"},
+    {"name": "Zhang, Danni", "affiliation": "Shenyang University of Chemical Technology", "orcid": "0009-0007-6766-2964"}
+  ],
+  "license": "MIT",
+  "keywords": ["hot pixels", "defective pixel correction", "calibration map", "UAV imagery", "small-object detection", "boundary-pixel density"]
+}

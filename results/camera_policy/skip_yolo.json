@@ -1,0 +1,300 @@
+{
+  "rule": "PROTOCOL.md Amendment 8 (2026-11-23)",
+  "threshold": 0.0034,
+  "entries": [
+    {
+      "condition": "dots_0.1",
+      "seed": 401,
+      "mean_density": 0.0009998155485738788,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "dots_0.1",
+      "seed": 502,
+      "mean_density": 0.0009998155485738788,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "dots_0.1",
+      "seed": 603,
+      "mean_density": 0.0009998155485738788,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "dots_1",
+      "seed": 401,
+      "mean_density": 0.009999978203937577,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "dots_1",
+      "seed": 502,
+      "mean_density": 0.009999978203937577,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "dots_1",
+      "seed": 603,
+      "mean_density": 0.009999978203937577,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "col1_0.1",
+      "seed": 401,
+      "mean_density": 0.0009998155485738788,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "col1_0.1",
+      "seed": 502,
+      "mean_density": 0.0009998155485738788,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "col1_0.1",
+      "seed": 603,
+      "mean_density": 0.0009996387619024677,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "col1_1",
+      "seed": 401,
+      "mean_density": 0.009999211049249616,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "col1_1",
+      "seed": 502,
+      "mean_density": 0.009999534548214417,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "col1_1",
+      "seed": 603,
+      "mean_density": 0.0099986472367681,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "col7_0.1",
+      "seed": 401,
+      "mean_density": 0.0002903147837598979,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "col7_0.1",
+      "seed": 502,
+      "mean_density": 0.00029031432331000915,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "col7_0.1",
+      "seed": 603,
+      "mean_density": 0.00029040271664571466,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "col7_1",
+      "seed": 401,
+      "mean_density": 0.002850704801387407,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "col7_1",
+      "seed": 502,
+      "mean_density": 0.002847797458199596,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "col7_1",
+      "seed": 603,
+      "mean_density": 0.002842734865320045,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "clu3_0.1",
+      "seed": 401,
+      "mean_density": 0.0008886280109881193,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "clu3_0.1",
+      "seed": 502,
+      "mean_density": 0.0008886190382144172,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "clu3_0.1",
+      "seed": 603,
+      "mean_density": 0.0008886626172526964,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "clu3_1",
+      "seed": 401,
+      "mean_density": 0.008872273933588313,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "clu3_1",
+      "seed": 502,
+      "mean_density": 0.008872408762023316,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "clu3_1",
+      "seed": 603,
+      "mean_density": 0.00887212778417492,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "clu9_0.1",
+      "seed": 401,
+      "mean_density": 0.00039991115637567405,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "clu9_0.1",
+      "seed": 502,
+      "mean_density": 0.00039990332675161384,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "clu9_0.1",
+      "seed": 603,
+      "mean_density": 0.0003999028102804246,
+      "images": 1610,
+      "handling": "H0"
+    },
+    {
+      "condition": "clu9_1",
+      "seed": 401,
+      "mean_density": 0.003936545369881347,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "clu9_1",
+      "seed": 502,
+      "mean_density": 0.003935841586985627,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "clu9_1",
+      "seed": 603,
+      "mean_density": 0.00393604540925121,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "row3_1",
+      "seed": 401,
+      "mean_density": 0.007319519076268102,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "row3_1",
+      "seed": 502,
+      "mean_density": 0.0073121770379229335,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "row3_1",
+      "seed": 603,
+      "mean_density": 0.00730783621893935,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "mixed_1",
+      "seed": 401,
+      "mean_density": 0.007608058731988566,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "mixed_1",
+      "seed": 502,
+      "mean_density": 0.007607777754111532,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "mixed_1",
+      "seed": 603,
+      "mean_density": 0.007607051876056391,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "dots_1_maskerr",
+      "seed": 401,
+      "mean_density": 0.008999912621073804,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "dots_1_maskerr",
+      "seed": 502,
+      "mean_density": 0.009000018532984298,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "dots_1_maskerr",
+      "seed": 603,
+      "mean_density": 0.008999917675325302,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "clu3_1_maskerr",
+      "seed": 401,
+      "mean_density": 0.007987937973231683,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "clu3_1_maskerr",
+      "seed": 502,
+      "mean_density": 0.00798789939230205,
+      "images": 1610,
+      "handling": "H4"
+    },
+    {
+      "condition": "clu3_1_maskerr",
+      "seed": 603,
+      "mean_density": 0.007987851324266522,
+      "images": 1610,
+      "handling": "H4"
+    }
+  ]
+}

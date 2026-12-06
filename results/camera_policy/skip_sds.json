@@ -1,0 +1,104 @@
+{
+  "rule": "PROTOCOL.md Amendment 8 (2026-11-23)",
+  "threshold": 0.0034,
+  "entries": [
+    {
+      "condition": "dots_0.1",
+      "seed": 401,
+      "mean_density": 0.0010000284475135247,
+      "images": 1780,
+      "handling": "H0"
+    },
+    {
+      "condition": "dots_1",
+      "seed": 401,
+      "mean_density": 0.01,
+      "images": 1780,
+      "handling": "H4"
+    },
+    {
+      "condition": "col1_0.1",
+      "seed": 401,
+      "mean_density": 0.0010000284475135247,
+      "images": 1780,
+      "handling": "H0"
+    },
+    {
+      "condition": "col1_1",
+      "seed": 401,
+      "mean_density": 0.009999356544336941,
+      "images": 1780,
+      "handling": "H4"
+    },
+    {
+      "condition": "col7_0.1",
+      "seed": 401,
+      "mean_density": 0.00028706263979920936,
+      "images": 1780,
+      "handling": "H0"
+    },
+    {
+      "condition": "col7_1",
+      "seed": 401,
+      "mean_density": 0.0028414453450114436,
+      "images": 1780,
+      "handling": "H0"
+    },
+    {
+      "condition": "clu3_0.1",
+      "seed": 401,
+      "mean_density": 0.0008886927365099181,
+      "images": 1780,
+      "handling": "H0"
+    },
+    {
+      "condition": "clu3_1",
+      "seed": 401,
+      "mean_density": 0.008874320578551984,
+      "images": 1780,
+      "handling": "H4"
+    },
+    {
+      "condition": "clu9_0.1",
+      "seed": 401,
+      "mean_density": 0.00039647103176151336,
+      "images": 1780,
+      "handling": "H0"
+    },
+    {
+      "condition": "clu9_1",
+      "seed": 401,
+      "mean_density": 0.003934032383565682,
+      "images": 1780,
+      "handling": "H4"
+    },
+    {
+      "condition": "row3_1",
+      "seed": 401,
+      "mean_density": 0.006858516088288078,
+      "images": 1780,
+      "handling": "H4"
+    },
+    {
+      "condition": "mixed_1",
+      "seed": 401,
+      "mean_density": 0.00728709129050926,
+      "images": 1780,
+      "handling": "H4"
+    },
+    {
+      "condition": "dots_1_maskerr",
+      "seed": 401,
+      "mean_density": 0.009000038404143257,
+      "images": 1780,
+      "handling": "H4"
+    },
+    {
+      "condition": "clu3_1_maskerr",
+      "seed": 401,
+      "mean_density": 0.00798891732285598,
+      "images": 1780,
+      "handling": "H4"
+    }
+  ]
+}

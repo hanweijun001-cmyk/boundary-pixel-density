@@ -1,0 +1,100 @@
+{
+  "figure": "fig2_examples",
+  "script": "F:\\在研项目\\UAV缺陷SCI\\figures\\ivc_fig2_examples.py",
+  "script_sha256": "350a12d922294a4fe6f9a9c79f1d2a1b67dcec6f112e012129d1bb17da52fa54",
+  "inputs": [
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\defects.py",
+      "sha256": "218c8624fdc8fac6bd606aa9eac72f441ae482331c2c61f8aae932dc43d33841"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\study_io.py",
+      "sha256": "2aa3d41bfeca047cf390b2ac9828420f4776db347d34614f2846ddb944f4680b"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\evaluate.py",
+      "sha256": "15b28dbc662fdbeb781b3c3ebcfebbc19ecd38acf3fd0807e0d5adb4744d440a"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\evaluate_multi_v2.py",
+      "sha256": "98768dfcb40e040e1966935e18fb929892a7f2723e8a0065278b401495679657"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\evaluate_realmap.py",
+      "sha256": "a42e3cb3689e3991853c2fc573f8139c0886581ae1c03641339708aee0da63d6"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\make_conditions.py",
+      "sha256": "5cebff5bb11e1f92b85a64f8a673899773d53df16afa87ea392892f0facba4ac"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\camera_policy.py",
+      "sha256": "720cd556a204ed3fa84400b27114f767ea708bb15bbb2bb2f427fda23eab6e31"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\realmap\\realmap.py",
+      "sha256": "509b711f39a13b8bb55452f4c4ec512b92256aaad041de48793f5aed8664bd06"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\realmap\\download\\D_c01_bpm.fits",
+      "sha256": "24d78b7c53d02cbd6fdd3ddc08946c325176e48617b782064eebb00029059e70"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\realmap\\download\\hyb2_onc_c_dark_bpx_taf_10_20190714.fit",
+      "sha256": "69b090e24df846c7de344f9a639c8dd1f92b8cc510dbf0a7ff69c4a7144e8676"
+    },
+    {
+      "path": "F:\\codex_tasks\\2026-11-28_fig45\\brief.md",
+      "sha256": "108dc8adf2c871f247fef8fbf35b518028488fc9d7ddcac9b51a192c1b9e727e"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\descriptor_compare\\descriptor_values.csv",
+      "sha256": "c9804b3cc83b532f6c7d9769521e618823fac67cd199af260abdacc230b4e4f6"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\manuscript\\06_tables_figures.md",
+      "sha256": "f86d50185e4e3519970300a0ce420d9c70230378efc7cfafa95d06b125335881"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\PROTOCOL.md",
+      "sha256": "000caf29fb8c5fd947ea1a3989b3d53a9b242d1657f313e5558c858acb946251"
+    },
+    {
+      "path": "F:\\共享资产\\UAV_SOD_无人机小目标\\datasets\\visdrone\\images\\test\\0000006_00159_d_0000001.jpg",
+      "sha256": "fc3c855632651b98bb5271a0a490079eacb7d9b21a3219ae6f9221a836d7b4da"
+    }
+  ],
+  "outputs": {
+    "F:\\在研项目\\UAV缺陷SCI\\figures\\out_ivc\\fig2_examples.pdf": "c67e18c3dfc04541c81b234c9a62202746195732550fee2f7d5f919f0799722d",
+    "F:\\在研项目\\UAV缺陷SCI\\figures\\out_ivc\\fig2_examples.png": "408f903b4e09ff7971edebbde617c475f4b0db6adf4b24451485131ee0252242"
+  },
+  "notes": [
+    "Fig. 2. Defects differ in how much image they border, not only in how many pixels they cover.",
+    "VisDrone2019-DET test-dev 0000006_00159_d_0000001.jpg, 1360×765, defect seed 401.",
+    "Study JPEG decoder via OpenCV 5.0.0; BGR converted to RGB for display.",
+    "Nearest-neighbour crops. Only supplied-mask boundary pixels are coloured, using zero-padded 3×3 erosion.",
+    "64×64 native-pixel windows centred on the supplied-mask defect pixel nearest the image centre. Ties use smallest row then column. Windows shift inward if needed. Coordinates are zero-based.",
+    "dots_0.1: x=[653,717), y=[364,428); nearest (row, col)=(396, 685).",
+    "dots_1: x=[642,706), y=[343,407); nearest (row, col)=(375, 674).",
+    "col1_0.1: x=[634,698), y=[242,306); nearest (row, col)=(274, 666).",
+    "col1_1: x=[637,701), y=[350,414); nearest (row, col)=(382, 669).",
+    "col7_0.1: x=[946,1010), y=[116,180); nearest (row, col)=(148, 978).",
+    "col7_1: x=[1016,1080), y=[350,414); nearest (row, col)=(382, 1048).",
+    "clu3_0.1: x=[626,690), y=[368,432); nearest (row, col)=(400, 658).",
+    "clu3_1: x=[633,697), y=[365,429); nearest (row, col)=(397, 665).",
+    "clu9_0.1: x=[703,767), y=[331,395); nearest (row, col)=(363, 735).",
+    "clu9_1: x=[646,710), y=[357,421); nearest (row, col)=(389, 678).",
+    "row3_1: x=[647,711), y=[406,470); nearest (row, col)=(438, 679).",
+    "mixed_1: x=[650,714), y=[353,417); nearest (row, col)=(385, 682).",
+    "dots_1_maskerr: x=[642,706), y=[343,407); nearest (row, col)=(375, 674).",
+    "clu3_1_maskerr: x=[633,697), y=[365,429); nearest (row, col)=(397, 665).",
+    "real_decam: x=[862,926), y=[268,332); nearest (row, col)=(300, 894).",
+    "real_decamctr: x=[957,1021), y=[350,414); nearest (row, col)=(382, 989).",
+    "real_hayabusa: x=[646,710), y=[349,413); nearest (row, col)=(381, 678).",
+    "COCO scoring is outside the data path; unavailable scoring entry points would raise on use."
+  ],
+  "python": "3.12.14",
+  "matplotlib": "3.10.3",
+  "made": "2026-12-05 19:12:36",
+  "integrity": "drawn by code from result files only; no generative or AI image editing"
+}

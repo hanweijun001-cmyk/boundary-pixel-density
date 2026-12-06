@@ -1,0 +1,69 @@
+{
+  "resamples": 2000,
+  "seed": 20261117,
+  "clusters": 8,
+  "images": 1780,
+  "paired_seed_sets": 1,
+  "A": [
+    "results_multi\\sds_test\\T1s42\\clu9_0.1\\s401\\H1"
+  ],
+  "B": [
+    "results_multi\\sds_test\\T1s42\\clu9_0.1\\s401\\H0"
+  ],
+  "direction": "A minus B; latency ratios A/B; accuracy in percentage points",
+  "metrics": {
+    "AP_difference": {
+      "point": -0.012821940746569283,
+      "low95": -0.07233438197005171,
+      "high95": 0.09467917727073517,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "AP_small_difference": {
+      "point": 0.030889014876560594,
+      "low95": -0.38092439048195675,
+      "high95": 0.3123457733366764,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "AP50_difference": {
+      "point": 0.05005255196475389,
+      "low95": -0.010764563561089346,
+      "high95": 0.2928654346085195,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    }
+  },
+  "latency": {
+    "median_ms_difference": {
+      "point": 365.32850010553375,
+      "low95": 84.74322488182224,
+      "high95": 380.8359287024359,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "median_latency_ratio": {
+      "point": 10.191764062346191,
+      "low95": 3.673412353486708,
+      "high95": 10.502550706424872,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "mean_ms_difference": {
+      "point": 280.0578262333188,
+      "low95": 161.67537116869423,
+      "high95": 378.8212663916295,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "mean_latency_ratio": {
+      "point": 8.321487085456248,
+      "low95": 6.496813303302811,
+      "high95": 9.461275980975563,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    }
+  },
+  "resampling": "Uniform sampling of video groups with replacement; every image in each drawn cluster replicated; same draws for both arms and all seeds; arithmetic mean across matched seeds",
+  "undefined": "Resamples without any valid GT for a metric are undefined, excluded from its percentile, and counted explicitly"
+}

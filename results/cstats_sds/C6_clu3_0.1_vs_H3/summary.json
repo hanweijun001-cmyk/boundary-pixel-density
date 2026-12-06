@@ -1,0 +1,71 @@
+{
+  "resamples": 2000,
+  "seed": 20261117,
+  "clusters": 8,
+  "images": 1780,
+  "paired_seed_sets": 2,
+  "A": [
+    "results_multi\\sds_test\\T0s42\\clu3_0.1\\s401\\H4",
+    "results_multi\\sds_test\\T1s42\\clu3_0.1\\s401\\H4"
+  ],
+  "B": [
+    "results_multi\\sds_test\\T0s42\\clu3_0.1\\s401\\H3",
+    "results_multi\\sds_test\\T1s42\\clu3_0.1\\s401\\H3"
+  ],
+  "direction": "A minus B; latency ratios A/B; accuracy in percentage points",
+  "metrics": {
+    "AP_difference": {
+      "point": 0.007261044544204509,
+      "low95": -0.0070555617830152075,
+      "high95": 0.013188189890723123,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "AP_small_difference": {
+      "point": 0.004767943395986407,
+      "low95": -0.061818674191141954,
+      "high95": 0.008529521581930537,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "AP50_difference": {
+      "point": 0.004139876365989892,
+      "low95": -0.02135097437507838,
+      "high95": 0.0139409120611222,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    }
+  },
+  "latency": {
+    "median_ms_difference": {
+      "point": -0.09267500718124211,
+      "low95": -5.928151274565607,
+      "high95": 1.25147495418787,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "median_latency_ratio": {
+      "point": 0.9992516613180892,
+      "low95": 0.959639975556894,
+      "high95": 1.0109900972562738,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "mean_ms_difference": {
+      "point": -2.6363974696435974,
+      "low95": -6.09646014487803,
+      "high95": -0.008627683072290901,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    },
+    "mean_latency_ratio": {
+      "point": 0.9763041735246143,
+      "low95": 0.9592070555590717,
+      "high95": 0.9998618678766644,
+      "finite_resamples": 2000,
+      "undefined_resamples": 0
+    }
+  },
+  "resampling": "Uniform sampling of video groups with replacement; every image in each drawn cluster replicated; same draws for both arms and all seeds; arithmetic mean across matched seeds",
+  "undefined": "Resamples without any valid GT for a metric are undefined, excluded from its percentile, and counted explicitly"
+}

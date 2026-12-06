@@ -1,0 +1,206 @@
+{
+  "figure": "graphical_abstract",
+  "script": "F:\\在研项目\\UAV缺陷SCI\\figures\\ivc_graphical_abstract.py",
+  "script_sha256": "45b3a65b65911f0ceffc76015c01136c648279b4946260c387e39a52d7fc36d9",
+  "inputs": [
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\defects.py",
+      "sha256": "218c8624fdc8fac6bd606aa9eac72f441ae482331c2c61f8aae932dc43d33841"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\study_io.py",
+      "sha256": "2aa3d41bfeca047cf390b2ac9828420f4776db347d34614f2846ddb944f4680b"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\make_conditions.py",
+      "sha256": "5cebff5bb11e1f92b85a64f8a673899773d53df16afa87ea392892f0facba4ac"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\evaluate.py",
+      "sha256": "15b28dbc662fdbeb781b3c3ebcfebbc19ecd38acf3fd0807e0d5adb4744d440a"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\evaluate_multi_v2.py",
+      "sha256": "98768dfcb40e040e1966935e18fb929892a7f2723e8a0065278b401495679657"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\evaluate_realmap.py",
+      "sha256": "a42e3cb3689e3991853c2fc573f8139c0886581ae1c03641339708aee0da63d6"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\camera_policy.py",
+      "sha256": "720cd556a204ed3fa84400b27114f767ea708bb15bbb2bb2f427fda23eab6e31"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\realmap\\realmap.py",
+      "sha256": "509b711f39a13b8bb55452f4c4ec512b92256aaad041de48793f5aed8664bd06"
+    },
+    {
+      "path": "F:\\共享资产\\UAV_SOD_无人机小目标\\datasets\\visdrone\\images\\test\\0000006_00159_d_0000001.jpg",
+      "sha256": "fc3c855632651b98bb5271a0a490079eacb7d9b21a3219ae6f9221a836d7b4da"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\descriptor_compare\\descriptor_values.csv",
+      "sha256": "c9804b3cc83b532f6c7d9769521e618823fac67cd199af260abdacc230b4e4f6"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\dots_0.1\\s401\\H0\\summary.json",
+      "sha256": "c0853e04caf2e25e8f4be564cbc6470b214a26c6dc6be307566b0568a1a55ffd"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\dots_0.1\\s401\\H4\\summary.json",
+      "sha256": "eca881d3b4d31c0bd1641ece1d23829256f7d0c2afccd974da2511a9b696a3f9"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\dots_1\\s401\\H0\\summary.json",
+      "sha256": "8afbe6a218703942520cdbc0d5897e12fd57a8a4c0e51e6761b9b0da42815b40"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\dots_1\\s401\\H4\\summary.json",
+      "sha256": "a01c8bf8990e6f707998431cafd717326e5cea7e8201c40cb9878db7a5bcc815"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\col1_0.1\\s401\\H0\\summary.json",
+      "sha256": "12b8063a2326053731d89a7623ff38b6c407d00deb971102a09698c20fbc6ee2"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\col1_0.1\\s401\\H4\\summary.json",
+      "sha256": "8e7781b14df2e0f8e0c20526a263b63d08a21eb61f57d44564a1d3e02eb63ef6"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\col1_1\\s401\\H0\\summary.json",
+      "sha256": "2a71f50cd0649523ff1bb61d78f4557878c2ee21d28fb830c83900a1bb80b0c6"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\col1_1\\s401\\H4\\summary.json",
+      "sha256": "7f3757c24c5f6a400ada6a98cf59c88f82d18260a5ec389409944acdcc306acb"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\col7_0.1\\s401\\H0\\summary.json",
+      "sha256": "29a869e74fd28c2567fbe17784fc41522fc6b426e3a62158b6dd115459a4b0e6"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\col7_0.1\\s401\\H4\\summary.json",
+      "sha256": "3d895aba69e3d725974b80a7e8f429d52f7c68351b331f31f515e0c8cb9e5c5d"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\col7_1\\s401\\H0\\summary.json",
+      "sha256": "6e620f8cfdc2dc7f1591646eacf6e8e22ab7747b47c254f485955733d839985a"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\col7_1\\s401\\H4\\summary.json",
+      "sha256": "bcc2a06f03094899bff3d30385a6bc56fa402a056af6e89209bdefc41268b4f1"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\clu3_0.1\\s401\\H0\\summary.json",
+      "sha256": "0242d49560493e32fe0131512a242685ea6a8a9cf2289ec104923d8b822e7fed"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\clu3_0.1\\s401\\H4\\summary.json",
+      "sha256": "d7bdbee0662a2d9497b77a690a38a90ab56fc498a7b849af5d88c503fbcabed1"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\clu3_1\\s401\\H0\\summary.json",
+      "sha256": "b9e6a2c8eb63166f1474c9e694362db09dd866bad08e58767e19855ecc37b27a"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\clu3_1\\s401\\H4\\summary.json",
+      "sha256": "cc62abba0b2ff3aa09ab553073cdcb16ff301cfd4736c902117c3d7dee7ce4c5"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\clu9_0.1\\s401\\H0\\summary.json",
+      "sha256": "88e45fb5e8b9e54bd183adbdca3e34ac7104177910772715b726eebf12267b3b"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\clu9_0.1\\s401\\H4\\summary.json",
+      "sha256": "f60762fff8cd5d597a60cdef02f27950dceddf212d08fc4e3aa1d1faca3a8352"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\clu9_1\\s401\\H0\\summary.json",
+      "sha256": "7ce7eb7c2bd390c98a9b7a69f656a71eb2caa558a500f27ffdd4c629d3b6a9b2"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\clu9_1\\s401\\H4\\summary.json",
+      "sha256": "99ce643c4cb6cb67d671d37db080803b044c1221043094ab422a5d0f09a6a3af"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\row3_1\\s401\\H0\\summary.json",
+      "sha256": "bca06a76a3f9f8217e358332198f98578f5671b842c100e5a90b20d816476dd8"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\row3_1\\s401\\H4\\summary.json",
+      "sha256": "871d917d68938bb5045e376e4e40c0351b62f2f52e893b31a9720d2f4d0d5b76"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\mixed_1\\s401\\H0\\summary.json",
+      "sha256": "bbdd6a7910f9ab7666ad8c5afd95915eef6e85f85e62f016b84c1582cb21298f"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\mixed_1\\s401\\H4\\summary.json",
+      "sha256": "faad9bd9919f5eac512ae633e820b1f5cdf6fb5e9f857c0f1a88c107a2524190"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\dots_1_maskerr\\s401\\H0\\summary.json",
+      "sha256": "2e97a50d207e2cfd32436e4bf8f56848c2efffc03ac55baf887422b029a28608"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\dots_1_maskerr\\s401\\H4\\summary.json",
+      "sha256": "6a8fbcda57b9ef84019dd8cdb97f2b8bca72edf8e9c2eda789c9498de58c95b0"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\clu3_1_maskerr\\s401\\H0\\summary.json",
+      "sha256": "a7c353f878209dcf0aae3aae5ab88bf439346bbc144d79b6f8b9d64bebe5a61d"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\rtdetr_adamw_test-dev\\T1a\\clu3_1_maskerr\\s401\\H4\\summary.json",
+      "sha256": "04545030066848912111e5c90e8f1d981eac059fb58d6f6ab4d7804e0ffd16ff"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\cstats\\c7_table.csv",
+      "sha256": "da42d446c644a5a515282317eba7291fe25d199222b5988982fb8dcd4e33db23"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\cstats_rtdetr_adamw\\c7_table.csv",
+      "sha256": "cdffea4b6d03e3477d92d826445a4a625653f1a4f654078e73bae90e53f2be91"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\cstats_sds\\c7_table.csv",
+      "sha256": "7b5eb3f7f22355a808fab233e636bc5915ef315722356503eb868d342bc06feb"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\c7_latency\\c7_latency_cpuside_repro.json",
+      "sha256": "0a9e38a4d377acbaae9f539f868e1fc1d9a0860ae41025297107d1224ed36e3b"
+    },
+    {
+      "path": "C:\\Windows\\Fonts\\arial.ttf",
+      "sha256": "5f9f2d8104ad5e69e1be8107224063dc8c36f9e24680b2f9be324244c0b424a1"
+    },
+    {
+      "path": "C:\\Windows\\Fonts\\ariali.ttf",
+      "sha256": "c30c71d614e143c0d4e42aaf04d9a1f50f90b365a2654eb3f2c6598e5655af08"
+    },
+    {
+      "path": "C:\\Windows\\Fonts\\arialbd.ttf",
+      "sha256": "3680a1bbffab914f36b27d5fd97b193de5bccfab882c41b41b5f8f99457b4820"
+    }
+  ],
+  "outputs": {
+    "F:\\在研项目\\UAV缺陷SCI\\figures\\out_ivc\\graphical_abstract.pdf": "75afeba10ac68d1cb431ee3309296f7d69de891c04fefc95067d8b446a18df31",
+    "F:\\在研项目\\UAV缺陷SCI\\figures\\out_ivc\\graphical_abstract.png": "cdc2eb0d122da76420937fc1dd788703580d8642af4bd55d5064e3c7d4d91a06"
+  },
+  "notes": [
+    "Fig. 2 source: 0000006_00159_d_0000001.jpg (1360×765), defect seed 401; 1 JPEG header(s) inspected; OpenCV 5.0.0.",
+    "Full supplied masks use zero-padded 3×3 erosion. Crops use Fig. 2's nearest-defect rule, zero-based half-open coordinates and nearest-neighbour display.",
+    "Fig. 2's fail-fast COCO import shim was used for the unused scoring imports.",
+    "dots_1: coverage 1.0000%; full-image ρ_b 0.010000000 (H4); 64×64 crop x=[642,706), y=[343,407); 41 boundary and 0 interior defect pixels in crop.",
+    "col7_1: coverage 1.0000%; full-image ρ_b 0.002877739 (H0); 64×64 crop x=[1016,1080), y=[350,414); 128 boundary and 320 interior defect pixels in crop.",
+    "Scatter: 14 defect conditions per study, AP_small(T1+H4) minus AP_small(T1+H0), in points. Sources and tie-averaged Spearman ranks follow Fig. 3a; RT-DETR-l uses AdamW T1a s401.",
+    "Spearman r_s (YOLOv8s / RT-DETR-l / SeaDronesSee): 0.90 / 0.89 / 0.61.",
+    "Pooled P8 − T1+H4 (points): yolo -0.038723, rtdetr -0.026125, sds -0.037188. Largest absolute difference 0.039 (yolo, to three decimals), rounded up to 0.04 for display.",
+    "CPU-side P8 change relative to H4: yolo -29.125%, rtdetr -29.100%, sds -28.889%. All round to -29%."
+  ],
+  "python": "3.12.14",
+  "matplotlib": "3.10.3",
+  "made": "2026-12-05 19:05:48",
+  "integrity": "drawn by code from result files only; no generative or AI image editing"
+}

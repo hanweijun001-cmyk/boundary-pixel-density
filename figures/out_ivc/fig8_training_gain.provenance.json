@@ -1,0 +1,32 @@
+{
+  "figure": "fig8_training_gain",
+  "script": "F:\\在研项目\\UAV缺陷SCI\\figures\\ivc_fig8_training_gain.py",
+  "script_sha256": "dee146a2c396a1d625834d938892381b654c84f20a32a9299a65ae895f823068",
+  "inputs": [
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\cstats_table\\cstats_table.csv",
+      "sha256": "5da93545f9840e3abe3bbd732a602e35b4c966b17645073f6e1c8bf9b0950f21"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\realmap_ci\\realmap_ci.json",
+      "sha256": "35f82bf8b88089b51d9671dd38817cd5478eb6255fdab92156645980e44219c7"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\cstats_rtdetr_adamw\\cstats_table.csv",
+      "sha256": "e4dfdd695a4a287596a992df7b7d3262bd4c1ceb24c64bb89dc9f22944e0d4c8"
+    },
+    {
+      "path": "F:\\在研项目\\UAV缺陷SCI\\code\\results_multi\\realmap_ci_rtdetr_adamw\\realmap_ci.json",
+      "sha256": "b750db6511ceb390d6084836a16932f54085eec7d715dbbd6e4a74fec81ba00c"
+    }
+  ],
+  "outputs": {
+    "F:\\在研项目\\UAV缺陷SCI\\figures\\out_ivc\\fig8_training_gain.pdf": "9c91d4c625aa30ff0cdcafb12c6c87eecda5f230b46ed19d0384bb80b7c51281",
+    "F:\\在研项目\\UAV缺陷SCI\\figures\\out_ivc\\fig8_training_gain.png": "04effa9492247b87c4048fa3513acf1556893a23635d5199171ff503e31b0e9b"
+  },
+  "notes": [],
+  "python": "3.12.14",
+  "matplotlib": "3.10.3",
+  "made": "2026-12-05 19:12:38",
+  "integrity": "drawn by code from result files only; no generative or AI image editing"
+}

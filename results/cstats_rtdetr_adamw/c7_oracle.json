@@ -1,0 +1,160 @@
+{
+  "study": "rtdetr_adamw",
+  "entries": [
+    {
+      "condition": "dots_0.1",
+      "seed": 401,
+      "AP_small": {
+        "H0": 13.18535935067111,
+        "H4": 13.397781865343688
+      },
+      "chosen_handling": "H0",
+      "oracle_handling": "H4",
+      "regret": 0.21242251467257844
+    },
+    {
+      "condition": "dots_1",
+      "seed": 401,
+      "AP_small": {
+        "H0": 12.073348890404178,
+        "H4": 13.391067640071231
+      },
+      "chosen_handling": "H4",
+      "oracle_handling": "H4",
+      "regret": 0.0
+    },
+    {
+      "condition": "col1_0.1",
+      "seed": 401,
+      "AP_small": {
+        "H0": 13.444373207959808,
+        "H4": 13.368551754463898
+      },
+      "chosen_handling": "H0",
+      "oracle_handling": "H0",
+      "regret": 0.0
+    },
+    {
+      "condition": "col1_1",
+      "seed": 401,
+      "AP_small": {
+        "H0": 12.912694226048721,
+        "H4": 13.345867718684767
+      },
+      "chosen_handling": "H4",
+      "oracle_handling": "H4",
+      "regret": 0.0
+    },
+    {
+      "condition": "col7_0.1",
+      "seed": 401,
+      "AP_small": {
+        "H0": 13.42112167208816,
+        "H4": 13.37441893730703
+      },
+      "chosen_handling": "H0",
+      "oracle_handling": "H0",
+      "regret": 0.0
+    },
+    {
+      "condition": "col7_1",
+      "seed": 401,
+      "AP_small": {
+        "H0": 13.110181735070523,
+        "H4": 13.223957954095699
+      },
+      "chosen_handling": "H0",
+      "oracle_handling": "H4",
+      "regret": 0.11377621902517632
+    },
+    {
+      "condition": "clu3_0.1",
+      "seed": 401,
+      "AP_small": {
+        "H0": 13.28128706125124,
+        "H4": 13.371770852863277
+      },
+      "chosen_handling": "H0",
+      "oracle_handling": "H4",
+      "regret": 0.09048379161203712
+    },
+    {
+      "condition": "clu3_1",
+      "seed": 401,
+      "AP_small": {
+        "H0": 12.33406714562629,
+        "H4": 13.365039974923018
+      },
+      "chosen_handling": "H4",
+      "oracle_handling": "H4",
+      "regret": 0.0
+    },
+    {
+      "condition": "clu9_0.1",
+      "seed": 401,
+      "AP_small": {
+        "H0": 13.329461261797757,
+        "H4": 13.401054726164402
+      },
+      "chosen_handling": "H0",
+      "oracle_handling": "H4",
+      "regret": 0.07159346436664471
+    },
+    {
+      "condition": "clu9_1",
+      "seed": 401,
+      "AP_small": {
+        "H0": 13.014408608260574,
+        "H4": 13.252416041711959
+      },
+      "chosen_handling": "H4",
+      "oracle_handling": "H4",
+      "regret": 0.0
+    },
+    {
+      "condition": "row3_1",
+      "seed": 401,
+      "AP_small": {
+        "H0": 13.126809127604727,
+        "H4": 13.323695134641556
+      },
+      "chosen_handling": "H4",
+      "oracle_handling": "H4",
+      "regret": 0.0
+    },
+    {
+      "condition": "mixed_1",
+      "seed": 401,
+      "AP_small": {
+        "H0": 12.784094597045598,
+        "H4": 13.325807021895741
+      },
+      "chosen_handling": "H4",
+      "oracle_handling": "H4",
+      "regret": 0.0
+    },
+    {
+      "condition": "dots_1_maskerr",
+      "seed": 401,
+      "AP_small": {
+        "H0": 12.073348890404178,
+        "H4": 13.196880957957521
+      },
+      "chosen_handling": "H4",
+      "oracle_handling": "H4",
+      "regret": 0.0
+    },
+    {
+      "condition": "clu3_1_maskerr",
+      "seed": 401,
+      "AP_small": {
+        "H0": 12.33406714562629,
+        "H4": 13.224861801549464
+      },
+      "chosen_handling": "H4",
+      "oracle_handling": "H4",
+      "regret": 0.0
+    }
+  ],
+  "pooled_mean_regret": 0.034876856405459754
+}

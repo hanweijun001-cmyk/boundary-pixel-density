@@ -1,0 +1,17 @@
+{
+  "figure": "fig1_schematic",
+  "script": "F:\\在研项目\\UAV缺陷SCI\\figures\\ivc_fig1_schematic.py",
+  "script_sha256": "067f8051e553c3e56c4b26690b8a0a1c64b8a374aa548add837455d6066ff8b1",
+  "inputs": [],
+  "outputs": {
+    "F:\\在研项目\\UAV缺陷SCI\\figures\\out_ivc\\fig1_schematic.pdf": "0b29c768b40551c49cff0f85963713b3176cd1e6e4584f55b951f5137474be01",
+    "F:\\在研项目\\UAV缺陷SCI\\figures\\out_ivc\\fig1_schematic.png": "41c069a27674e1b881e763da3573da3ec0cf3df61dcba864e658bd174f123baa"
+  },
+  "notes": [
+    "Fig. 1. One calibration map, one decision per camera."
+  ],
+  "python": "3.12.14",
+  "matplotlib": "3.10.3",
+  "made": "2026-12-05 19:12:34",
+  "integrity": "drawn by code from result files only; no generative or AI image editing"
+}

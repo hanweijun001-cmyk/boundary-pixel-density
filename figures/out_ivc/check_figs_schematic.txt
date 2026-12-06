@@ -1,0 +1,66 @@
+VisDrone test-dev: 0000006_00159_d_0000001.jpg (1360×765), first matching size in sorted list (1 JPEG headers inspected), defect seed 401.
+Crop: 128×128, x=[616,744), y=[318,446) (zero-based, pixels).
+Synthetic comparators: descriptor_values.csv means over 24 validation filenames at 1360×765; Table 1 rounds them.
+Real-map comparators are approximate PROTOCOL.md values; descriptor_values.csv has no real-map means.
+Ratio = image density / reference. Both mask-error images carry every generated defect.
+Border: figure treats outside the image as clean; descriptor CSV code uses OpenCV's default erosion border.
+Condition        Image ρ_b    Reference ρ_b  Table 1  Ratio    Rule/expected  Full true/supplied   Crop true/boundary/unmapped
+dots_0.1         0.000999616  0.000999616  0.00100   1.0000  H0 / H0    1040 /  1040     12 /   12 /    0
+dots_1           0.010000000  0.010000000  0.01000   1.0000  H4 / H4   10404 / 10404    167 /  167 /    0
+col1_0.1         0.000999616  0.000999616  0.00100   1.0000  H0 / H0    1040 /  1040      0 /    0 /    0
+col1_1           0.010000000  0.010000000  0.01000   1.0000  H4 / H4   10404 / 10404    128 /  128 /    0
+col7_0.1         0.000296040  0.000291234  0.00029   1.0165  H0 / H0    1040 /  1040      0 /    0 /    0
+col7_1           0.002877739  0.002863322  0.00286   1.0050  H0 / H0   10404 / 10404      0 /    0 /    0
+clu3_0.1         0.000889081  0.000888601  0.00089   1.0005  H0 / H0    1040 /  1040     27 /   24 /    0
+clu3_1           0.008877355  0.008872429  0.00887   1.0006  H4 / H4   10404 / 10404    162 /  144 /    0
+clu9_0.1         0.000397924  0.000396843  0.00040   1.0027  H0 / H0    1040 /  1040     81 /   32 /    0
+clu9_1           0.003935025  0.003934665  0.00393   1.0001  H4 / H4   10404 / 10404    233 /   86 /    0
+row3_1           0.007389466  0.007385621  0.00739   1.0005  H4 / H4   10404 / 10404    384 /  256 /    0
+mixed_1          0.007631680  0.007598480  0.00760   1.0044  H4 / H4   10404 / 10404    186 /   88 /    0
+dots_1_maskerr   0.008997501  0.009000745  0.00900   0.9996  H4 / H4   10404 /  9361    167 /  146 /   21
+clu3_1_maskerr   0.007991157  0.007987913  0.00799   1.0004  H4 / H4   10404 /  9364    162 /  136 /    9
+real_decam       0.012919070  0.011000000        —   1.1745  H4 / H4   22421 / 22421      0 /    0 /    0
+real_decamctr    0.000396002  0.000400000        —   0.9900  H0 / H0     421 /   421      0 /    0 /    0
+real_hayabusa    0.016554210  0.017000000        —   0.9738  H4 / H4   17223 / 17223    283 /  283 /    0
+Rule mismatches: none.
+Centred crops with no defect pixels: col1_0.1, col7_0.1, col7_1, real_decam, real_decamctr.
+fig1_schematic.png: 2244×708 px.
+fig2_examples.png: 2244×1464 px.
+fig1_schematic.pdf: 190.00 x 60.00 mm, TrueType fonts embedded.
+fig1_schematic provenance: script, both exports and all 0 inputs match SHA-256.
+fig2_examples.pdf: 190.00 x 124.00 mm, TrueType fonts embedded.
+fig2_examples provenance: script, both exports and all 15 inputs match SHA-256.
+Visual review: both PNGs inspected. No overlaps or clipped labels observed.
+
+Round 2
+VisDrone test-dev: 0000006_00159_d_0000001.jpg (1360×765), first matching size in sorted list (1 JPEG headers inspected), defect seed 401.
+Crops: 64×64. Windows are zero-based half-open intervals in native pixels.
+Centre: closest supplied-mask defect to the image midpoint by squared Euclidean distance, ties by row then column. Origin is (column − 32, row − 32), clamped to the image.
+Synthetic comparators: descriptor_values.csv means over 24 validation filenames at 1360×765; Table 1 rounds them.
+Real-map comparators are approximate PROTOCOL.md values; descriptor_values.csv has no real-map means.
+Ratio = image density / reference. Both mask-error images carry every generated defect.
+Border: figure treats outside the image as clean; descriptor CSV code uses OpenCV's default erosion border.
+Condition        Image ρ_b    Reference ρ_b  Table 1  Ratio    Rule/expected  Full true/supplied   Crop true/boundary/unmapped  Window and nearest mapped pixel
+dots_0.1         0.000999616  0.000999616  0.00100   1.0000  H0 / H0    1040 /  1040      3 /    3 /    0  x=[653,717), y=[364,428); nearest (row, col)=(396, 685)
+dots_1           0.010000000  0.010000000  0.01000   1.0000  H4 / H4   10404 / 10404     41 /   41 /    0  x=[642,706), y=[343,407); nearest (row, col)=(375, 674)
+col1_0.1         0.000999616  0.000999616  0.00100   1.0000  H0 / H0    1040 /  1040     33 /   33 /    0  x=[634,698), y=[242,306); nearest (row, col)=(274, 666)
+col1_1           0.010000000  0.010000000  0.01000   1.0000  H4 / H4   10404 / 10404     64 /   64 /    0  x=[637,701), y=[350,414); nearest (row, col)=(382, 669)
+col7_0.1         0.000296040  0.000291234  0.00029   1.0165  H0 / H0    1040 /  1040    228 /   71 /    0  x=[946,1010), y=[116,180); nearest (row, col)=(148, 978)
+col7_1           0.002877739  0.002863322  0.00286   1.0050  H0 / H0   10404 / 10404    448 /  128 /    0  x=[1016,1080), y=[350,414); nearest (row, col)=(382, 1048)
+clu3_0.1         0.000889081  0.000888601  0.00089   1.0005  H0 / H0    1040 /  1040      9 /    8 /    0  x=[626,690), y=[368,432); nearest (row, col)=(400, 658)
+clu3_1           0.008877355  0.008872429  0.00887   1.0006  H4 / H4   10404 / 10404     18 /   16 /    0  x=[633,697), y=[365,429); nearest (row, col)=(397, 665)
+clu9_0.1         0.000397924  0.000396843  0.00040   1.0027  H0 / H0    1040 /  1040    149 /   62 /    0  x=[703,767), y=[331,395); nearest (row, col)=(363, 735)
+clu9_1           0.003935025  0.003934665  0.00393   1.0001  H4 / H4   10404 / 10404     81 /   32 /    0  x=[646,710), y=[357,421); nearest (row, col)=(389, 678)
+row3_1           0.007389466  0.007385621  0.00739   1.0005  H4 / H4   10404 / 10404    192 /  128 /    0  x=[647,711), y=[406,470); nearest (row, col)=(438, 679)
+mixed_1          0.007631680  0.007598480  0.00760   1.0044  H4 / H4   10404 / 10404      6 /    6 /    0  x=[650,714), y=[353,417); nearest (row, col)=(385, 682)
+dots_1_maskerr   0.008997501  0.009000745  0.00900   0.9996  H4 / H4   10404 /  9361     41 /   36 /    5  x=[642,706), y=[343,407); nearest (row, col)=(375, 674)
+clu3_1_maskerr   0.007991157  0.007987913  0.00799   1.0004  H4 / H4   10404 /  9364     18 /   16 /    0  x=[633,697), y=[365,429); nearest (row, col)=(397, 665)
+real_decam       0.012919070  0.011000000        —   1.1745  H4 / H4   22421 / 22421      1 /    1 /    0  x=[862,926), y=[268,332); nearest (row, col)=(300, 894)
+real_decamctr    0.000396002  0.000400000        —   0.9900  H0 / H0     421 /   421     65 /   56 /    0  x=[957,1021), y=[350,414); nearest (row, col)=(382, 989)
+real_hayabusa    0.016554210  0.017000000        —   0.9738  H4 / H4   17223 / 17223     73 /   73 /    0  x=[646,710), y=[349,413); nearest (row, col)=(381, 678)
+Rule mismatches: none.
+All 17 crops contain mapped defects. All full-image boundary counts and choices match round 1.
+fig2_examples.png: 2244×1405 px.
+fig2_examples.pdf: 190.00 × 119.00 mm, embedded TrueType fonts, selectable text at 8 pt or larger.
+Provenance: figure script, both exports and all 15 inputs match SHA-256. Fig. 1 files still match their round-one provenance.
+Visual review: the exported PNG has no clipped or overlapping text. White outlines overlap where windows overlap. The dots and clusters 3×3 map-error conditions each share their window with the corresponding complete-map condition.

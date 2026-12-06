@@ -1,0 +1,3 @@
+2a761d433b461a4fa41acd3f85c6004deb150f0174ce1d1f8b3661c8f79694ee *PROTOCOL.md
+720cd556a204ed3fa84400b27114f767ea708bb15bbb2bb2f427fda23eab6e31 *code/camera_policy.py
+c1591a554805ccbdd1fa70282142a51a655fa7448f381ace731bb8361ebf64f7 *code/results_multi/camera_policy/val_descriptors.csv
